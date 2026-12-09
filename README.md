@@ -2,15 +2,24 @@
 
 Real-time 3D Lattice Boltzmann (D3Q19 TRT) aerodynamics wind tunnel written in Rust + `wgpu` (Vulkan), with a volumetric GPU raymarcher.
 
-## Features
-- **Solver:** GPU-accelerated 3D D3Q19 Two-Relaxation-Time (TRT) LBM
-- **Visualisation:** volumetric raymarcher with Smoke + Q-Criterion, Q-Criterion, Vorticity, Speed, $C_p$, and slice planes
-- **Presets:** Cow, Sphere, and Wing
-- **Headless capture:** supports `--screenshot` for reproducible renders
+## Highlights
+- **Solver:** GPU-accelerated 3D D3Q19 Two-Relaxation-Time (TRT) Lattice Boltzmann compute shaders in WGSL.
+- **Volumetric visualisation:** real-time raymarcher supporting Smoke + Q-Criterion, Q-Criterion isosurfaces, Vorticity, Velocity magnitude, $C_p$, and interactive slice planes.
+- **Presets:** Cow, Sphere, and Wing signed-distance-field (SDF) obstacles.
+- **Headless capture:** `--screenshot <path.png>` for reproducible renders.
 
-## Run
-Build artifacts live in `/mnt/sandbox/cow-cfd-3d/target` (see `.cargo/config.toml`).
+## Build & Run
+Requires a Rust toolchain and a Vulkan-capable GPU (uses `wgpu`).
 
 ```bash
-./run.sh
+cargo run --release
 ```
+
+To capture a screenshot headlessly:
+
+```bash
+cargo run --release -- --screenshot render.png
+```
+
+## License
+MIT
