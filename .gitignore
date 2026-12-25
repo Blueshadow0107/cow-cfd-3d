@@ -1,3 +1,5 @@
 /target/
 .cargo/config.toml
+.agents/
 *.png
+!docs/preview.png

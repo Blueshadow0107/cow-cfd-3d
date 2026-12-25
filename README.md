@@ -2,6 +2,8 @@
 
 Real-time 3D Lattice Boltzmann (D3Q19 TRT) aerodynamics wind tunnel written in Rust + `wgpu` (Vulkan), with a volumetric GPU raymarcher.
 
+![Real-time 3D D3Q19 Lattice Boltzmann wind tunnel volumetric render](docs/preview.png)
+
 ## Highlights
 - **Solver:** GPU-accelerated 3D D3Q19 Two-Relaxation-Time (TRT) Lattice Boltzmann compute shaders in WGSL.
 - **Volumetric visualisation:** real-time raymarcher supporting Smoke + Q-Criterion, Q-Criterion isosurfaces, Vorticity, Velocity magnitude, $C_p$, and interactive slice planes.
